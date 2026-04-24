@@ -4,41 +4,41 @@ class Dastur
 	static void Main()
 	{
 		//1-vazifa
-		// Console.Write("(yur,tushun,sakra,ogiril) buyruq kiriting: ");
-		// string buyruq = Console.ReadLine();
+		Console.Write("(yur,tushun,sakra,ogiril) buyruq kiriting: ");
+		string buyruq = Console.ReadLine();
 
-		// string buyruqNatija = buyruq.ToLower() switch
-		// {
-		// 	"yur"     => "robot yuryapdi",
-		// 	"tushun"  => "robot tushunyapdi",
-		// 	"sakra"   => "robot sakrayapdi",
-		// 	"o'giril" => "robot o'girilyapdi",
-		// 	_         => "nomalum buyruq"
-		// };
-		// Console.WriteLine(buyruqNatija);
+		string buyruqNatija = buyruq.ToLower() switch
+		{
+			"yur"     => "robot yuryapdi",
+			"tushun"  => "robot tushunyapdi",
+			"sakra"   => "robot sakrayapdi",
+			"o'giril" => "robot o'girilyapdi",
+			_         => "nomalum buyruq"
+		};
+		Console.WriteLine(buyruqNatija);
 
-		// //2-vazifa
-		// Console.Write("(olma,banan,anor,gilos) mahsulot nomini kiriting: ");
-		// string mahsulot = Console.ReadLine().ToLower();
+		//2-vazifa
+		Console.Write("(olma,banan,anor,gilos) mahsulot nomini kiriting: ");
+		string mahsulot = Console.ReadLine().ToLower();
 
-		// switch (mahsulot)
-		// {
-		// 	case "olma":
-		// 		Console.WriteLine("Narxi: 5000 so'm");
-		// 		break;
-		// 	case "banan":
-		// 		Console.WriteLine("Narxi: 4000 so'm");
-		// 		break;
-		// 	case "anor":
-		// 		Console.WriteLine("Narxi: 3000 so'm");
-		// 		break;
-		// 	case "gilos":
-		// 		Console.WriteLine("Narxi 2000 so'm");
-		// 		break;
-		// 	default:
-		// 		Console.WriteLine("Kechirasiz, bu mahsulot yo'q");
-		// 		break;
-		// }
+		switch (mahsulot)
+		{
+			case "olma":
+				Console.WriteLine("Narxi: 5000 so'm");
+				break;
+			case "banan":
+				Console.WriteLine("Narxi: 4000 so'm");
+				break;
+			case "anor":
+				Console.WriteLine("Narxi: 3000 so'm");
+				break;
+			case "gilos":
+				Console.WriteLine("Narxi 2000 so'm");
+				break;
+			default:
+				Console.WriteLine("Kechirasiz, bu mahsulot yo'q");
+				break;
+		}
 
 		//3-vazifa
 		Console.Write("Rang kiriting(qizil, sariq, yashil): ");
